@@ -1,0 +1,44 @@
+LOTERIA LAB — ESTUDO DE PROBABILIDADE (DADOS SIMULADOS)
+Urnas abstratas, nenhum dado real, nenhum palpite para aposta.
+
+== Urna A (6 de 36) ==
+  aleatorio   média 0.999 | acaso 1.000 | diferença -0.001 | z=-0.10 | máx 4
+  frequentes  média 1.005 | acaso 1.000 | diferença +0.005 | z=+0.45 | máx 5
+  recentes    média 1.005 | acaso 1.000 | diferença +0.005 | z=+0.45 | máx 5
+  atrasados   média 0.999 | acaso 1.000 | diferença -0.001 | z=-0.12 | máx 4
+  fixo        média 1.004 | acaso 1.000 | diferença +0.004 | z=+0.32 | máx 4
+
+== Urna B (5 de 28) ==
+  aleatorio   média 0.903 | acaso 0.893 | diferença +0.010 | z=+0.89 | máx 4
+  frequentes  média 0.889 | acaso 0.893 | diferença -0.004 | z=-0.36 | máx 4
+  recentes    média 0.909 | acaso 0.893 | diferença +0.017 | z=+1.48 | máx 4
+  atrasados   média 0.892 | acaso 0.893 | diferença -0.001 | z=-0.06 | máx 4
+  fixo        média 0.901 | acaso 0.893 | diferença +0.008 | z=+0.75 | máx 4
+
+== Urna C (8 de 24) ==
+  aleatorio   média 2.646 | acaso 2.667 | diferença -0.020 | z=-1.29 | máx 7
+  frequentes  média 2.657 | acaso 2.667 | diferença -0.010 | z=-0.64 | máx 7
+  recentes    média 2.661 | acaso 2.667 | diferença -0.006 | z=-0.37 | máx 6
+  atrasados   média 2.660 | acaso 2.667 | diferença -0.006 | z=-0.41 | máx 7
+  fixo        média 2.661 | acaso 2.667 | diferença -0.006 | z=-0.39 | máx 6
+
+== Repetição do experimento (100 sementes, Urna A (6 de 36)) ==
+  aleatorio   z médio -0.01 | |z|>2 em 7 de 100 repetições (esperado por acaso: ~5 em 100 por método)
+  frequentes  z médio -0.08 | |z|>2 em 2 de 100 repetições (esperado por acaso: ~5 em 100 por método)
+  recentes    z médio -0.15 | |z|>2 em 5 de 100 repetições (esperado por acaso: ~5 em 100 por método)
+  atrasados   z médio -0.05 | |z|>2 em 5 de 100 repetições (esperado por acaso: ~5 em 100 por método)
+  fixo        z médio -0.03 | |z|>2 em 2 de 100 repetições (esperado por acaso: ~5 em 100 por método)
+
+== Frequências numa urna honesta ==
+  5000 sorteios simulados; esperado por número: 833.3
+  mais frequente: nº 35 (893x) | menos frequente: nº 11 (774x)
+  qui-quadrado 39.9 (gl=35), percentil 89.0 entre urnas honestas simuladas — desigualdade aparente é normal.
+
+LEITURA HONESTA
+- Frequentes, recentes e atrasados descrevem o passado da urna;
+  não mudam a probabilidade do próximo sorteio, que continua
+  k/N para cada número, tenha ele saído ontem ou há meses.
+- |z| abaixo de ~2 é ruído. Com vários métodos e cenários,
+  algum |z|>2 aparece por acaso (testes múltiplos).
+- O valor do projeto é o método: dados validados, teste sem
+  vazamento de futuro, controle aleatório e conclusão honesta.

@@ -1,0 +1,386 @@
+{
+  "cenarios": [
+    {
+      "nome": "Urna A (6 de 36)",
+      "n": 36,
+      "k": 6,
+      "linhas": [
+        {
+          "metodo": "aleatorio",
+          "sorteios": 5000,
+          "media_acertos": 0.9988,
+          "esperado_acaso": 1.0,
+          "diferenca": -0.0012,
+          "z": -0.1,
+          "ic95": [
+            0.9754,
+            1.0222
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1528,
+            "1": 2165,
+            "2": 1109,
+            "3": 181,
+            "4": 17
+          }
+        },
+        {
+          "metodo": "frequentes",
+          "sorteios": 5000,
+          "media_acertos": 1.0054,
+          "esperado_acaso": 1.0,
+          "diferenca": 0.0054,
+          "z": 0.45,
+          "ic95": [
+            0.982,
+            1.0288
+          ],
+          "maximo": 5,
+          "distribuicao": {
+            "0": 1550,
+            "1": 2131,
+            "2": 1082,
+            "3": 217,
+            "4": 19,
+            "5": 1
+          }
+        },
+        {
+          "metodo": "recentes",
+          "sorteios": 5000,
+          "media_acertos": 1.0054,
+          "esperado_acaso": 1.0,
+          "diferenca": 0.0054,
+          "z": 0.45,
+          "ic95": [
+            0.982,
+            1.0288
+          ],
+          "maximo": 5,
+          "distribuicao": {
+            "0": 1498,
+            "1": 2209,
+            "2": 1077,
+            "3": 201,
+            "4": 14,
+            "5": 1
+          }
+        },
+        {
+          "metodo": "atrasados",
+          "sorteios": 5000,
+          "media_acertos": 0.9986,
+          "esperado_acaso": 1.0,
+          "diferenca": -0.0014,
+          "z": -0.12,
+          "ic95": [
+            0.9752,
+            1.022
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1557,
+            "1": 2161,
+            "2": 1026,
+            "3": 244,
+            "4": 12
+          }
+        },
+        {
+          "metodo": "fixo",
+          "sorteios": 5000,
+          "media_acertos": 1.0038,
+          "esperado_acaso": 1.0,
+          "diferenca": 0.0038,
+          "z": 0.32,
+          "ic95": [
+            0.9804,
+            1.0272
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1519,
+            "1": 2185,
+            "2": 1066,
+            "3": 218,
+            "4": 12
+          }
+        }
+      ]
+    },
+    {
+      "nome": "Urna B (5 de 28)",
+      "n": 28,
+      "k": 5,
+      "linhas": [
+        {
+          "metodo": "aleatorio",
+          "sorteios": 5000,
+          "media_acertos": 0.9028,
+          "esperado_acaso": 0.8929,
+          "diferenca": 0.0099,
+          "z": 0.89,
+          "ic95": [
+            0.8809,
+            0.9247
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1687,
+            "1": 2262,
+            "2": 905,
+            "3": 142,
+            "4": 4
+          }
+        },
+        {
+          "metodo": "frequentes",
+          "sorteios": 5000,
+          "media_acertos": 0.8888,
+          "esperado_acaso": 0.8929,
+          "diferenca": -0.0041,
+          "z": -0.36,
+          "ic95": [
+            0.8669,
+            0.9107
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1718,
+            "1": 2270,
+            "2": 870,
+            "3": 134,
+            "4": 8
+          }
+        },
+        {
+          "metodo": "recentes",
+          "sorteios": 5000,
+          "media_acertos": 0.9094,
+          "esperado_acaso": 0.8929,
+          "diferenca": 0.0165,
+          "z": 1.48,
+          "ic95": [
+            0.8875,
+            0.9313
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1690,
+            "1": 2222,
+            "2": 949,
+            "3": 129,
+            "4": 10
+          }
+        },
+        {
+          "metodo": "atrasados",
+          "sorteios": 5000,
+          "media_acertos": 0.8922,
+          "esperado_acaso": 0.8929,
+          "diferenca": -0.0007,
+          "z": -0.06,
+          "ic95": [
+            0.8703,
+            0.9141
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1730,
+            "1": 2200,
+            "2": 952,
+            "3": 115,
+            "4": 3
+          }
+        },
+        {
+          "metodo": "fixo",
+          "sorteios": 5000,
+          "media_acertos": 0.9012,
+          "esperado_acaso": 0.8929,
+          "diferenca": 0.0083,
+          "z": 0.75,
+          "ic95": [
+            0.8793,
+            0.9231
+          ],
+          "maximo": 4,
+          "distribuicao": {
+            "0": 1687,
+            "1": 2275,
+            "2": 893,
+            "3": 135,
+            "4": 10
+          }
+        }
+      ]
+    },
+    {
+      "nome": "Urna C (8 de 24)",
+      "n": 24,
+      "k": 8,
+      "linhas": [
+        {
+          "metodo": "aleatorio",
+          "sorteios": 5000,
+          "media_acertos": 2.6464,
+          "esperado_acaso": 2.6667,
+          "diferenca": -0.0203,
+          "z": -1.29,
+          "ic95": [
+            2.6156,
+            2.6772
+          ],
+          "maximo": 7,
+          "distribuicao": {
+            "0": 82,
+            "1": 679,
+            "2": 1506,
+            "3": 1652,
+            "4": 847,
+            "5": 208,
+            "6": 25,
+            "7": 1
+          }
+        },
+        {
+          "metodo": "frequentes",
+          "sorteios": 5000,
+          "media_acertos": 2.6566,
+          "esperado_acaso": 2.6667,
+          "diferenca": -0.0101,
+          "z": -0.64,
+          "ic95": [
+            2.6258,
+            2.6874
+          ],
+          "maximo": 7,
+          "distribuicao": {
+            "0": 86,
+            "1": 619,
+            "2": 1527,
+            "3": 1703,
+            "4": 840,
+            "5": 210,
+            "6": 14,
+            "7": 1
+          }
+        },
+        {
+          "metodo": "recentes",
+          "sorteios": 5000,
+          "media_acertos": 2.6608,
+          "esperado_acaso": 2.6667,
+          "diferenca": -0.0059,
+          "z": -0.37,
+          "ic95": [
+            2.63,
+            2.6916
+          ],
+          "maximo": 6,
+          "distribuicao": {
+            "0": 83,
+            "1": 600,
+            "2": 1561,
+            "3": 1699,
+            "4": 820,
+            "5": 217,
+            "6": 20
+          }
+        },
+        {
+          "metodo": "atrasados",
+          "sorteios": 5000,
+          "media_acertos": 2.6602,
+          "esperado_acaso": 2.6667,
+          "diferenca": -0.0065,
+          "z": -0.41,
+          "ic95": [
+            2.6294,
+            2.691
+          ],
+          "maximo": 7,
+          "distribuicao": {
+            "0": 92,
+            "1": 639,
+            "2": 1516,
+            "3": 1638,
+            "4": 880,
+            "5": 215,
+            "6": 19,
+            "7": 1
+          }
+        },
+        {
+          "metodo": "fixo",
+          "sorteios": 5000,
+          "media_acertos": 2.6606,
+          "esperado_acaso": 2.6667,
+          "diferenca": -0.0061,
+          "z": -0.39,
+          "ic95": [
+            2.6298,
+            2.6914
+          ],
+          "maximo": 6,
+          "distribuicao": {
+            "0": 92,
+            "1": 617,
+            "2": 1501,
+            "3": 1716,
+            "4": 856,
+            "5": 196,
+            "6": 22
+          }
+        }
+      ]
+    }
+  ],
+  "repeticoes": {
+    "cenario": "Urna A (6 de 36)",
+    "vezes": 100,
+    "por_metodo": {
+      "aleatorio": {
+        "z_medio": -0.01,
+        "vezes_abs_z_maior_2": 7,
+        "de": 100
+      },
+      "frequentes": {
+        "z_medio": -0.08,
+        "vezes_abs_z_maior_2": 2,
+        "de": 100
+      },
+      "recentes": {
+        "z_medio": -0.15,
+        "vezes_abs_z_maior_2": 5,
+        "de": 100
+      },
+      "atrasados": {
+        "z_medio": -0.05,
+        "vezes_abs_z_maior_2": 5,
+        "de": 100
+      },
+      "fixo": {
+        "z_medio": -0.03,
+        "vezes_abs_z_maior_2": 2,
+        "de": 100
+      }
+    }
+  },
+  "frequencias": {
+    "sorteios": 5000,
+    "esperado_por_numero": 833.3,
+    "mais_frequente": {
+      "numero": 35,
+      "vezes": 893
+    },
+    "menos_frequente": {
+      "numero": 11,
+      "vezes": 774
+    },
+    "qui_quadrado": 39.9,
+    "graus_liberdade": 35,
+    "percentil_entre_urnas_honestas": 89.0
+  }
+}

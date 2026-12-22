@@ -1,0 +1,54 @@
+RESUMO PARA A EQUIPE — LOTERIA LAB, ESTUDO DE PROBABILIDADE SIMULADO
+Data: 22/12/2026 · Diretor: Willyam · Execução: Quati
+
+DECISÃO
+O Loteria Lab foi transformado em estudo educacional de probabilidade
+com dados simulados. Sem monitoramento de sorteio real, sem palpite
+para aposta, sem dado real. Original preservado, nada alterado nele.
+
+O QUE FOI CONSTRUÍDO (pasta loteria_lab_probabilidade_simulada)
+- estudo_probabilidade.py: urnas abstratas 6 de 36, 5 de 28 e 8 de 24;
+  métodos aleatório (controle), frequentes, recentes (janela 100),
+  atrasados e fixo; 5.000 sorteios avaliados por urna.
+- Teste walk-forward sem vazamento de futuro: escolhe com o passado,
+  pontua, só depois atualiza as estatísticas.
+- Desempate aleatório semeado, corrigindo o viés pelo menor número
+  achado na auditoria de 21/12/2026.
+- Esperado teórico k²/N, variância hipergeométrica, z, IC95%.
+- Repetição com 100 sementes e qui-quadrado de frequências comparado
+  com urnas honestas simuladas.
+- testes.py (4 testes), README, relatório, CSV, JSON e gráfico SVG.
+- Só biblioteca padrão, roda no Termux: python3 estudo_probabilidade.py
+
+RESULTADO PROVADO NA EXECUÇÃO
+- Urna A: esperado 1,000; frequentes 1,005; recentes 1,005;
+  atrasados 0,999; aleatório 0,999; fixo 1,004.
+- Urna B: esperado 0,893; métodos entre 0,889 e 0,909 (z máx +1,48).
+- Urna C: esperado 2,667; métodos entre 2,646 e 2,661.
+- 100 repetições: |z| maior que 2 apareceu de 2 a 7 vezes por método,
+  compatível com os ~5 esperados por puro acaso.
+- Frequências desiguais numa urna honesta são normais: mais frequente
+  893x, menos frequente 774x, esperado 833,3 por número.
+
+CONCLUSÃO HONESTA
+Frequentes, recentes e atrasados descrevem o passado; não mudam a
+probabilidade do próximo sorteio. Nenhum método bateu o acaso.
+O valor do projeto é o método: validação, controle, reprodutibilidade
+e conclusão sem promessa. Serve como portfólio de ciência de dados.
+
+PENDENTE / PRÓXIMO PASSO (decisão do diretor)
+- Publicar como portfólio (GitHub) ou virar conteúdo educacional.
+- Nada oficial sem revisão da Lyra.
+
+ATUALIZAÇÃO 22/12/2026 (tarde) — PORTFÓLIO E CONTEÚDO EDUCACIONAL
+- GitHub preparado, NÃO publicado: conta willyamjosedasilva54-ops
+  conferida (0 repositórios públicos), nome proposto
+  loteria-lab-probabilidade-simulada, descrição, tópicos, licença MIT
+  proposta, capa social 1280x640 e lista de arquivos em
+  PUBLICACAO_GITHUB.md. Publicar público aguarda aprovação do diretor
+  e revisão da Lyra.
+- Conteúdo educacional pronto: docs/ARTIGO_EDUCACIONAL.md,
+  conteudo/ROTEIRO_VIDEO_CURTO.md, conteudo/CARROSSEL.md com 6 artes
+  1080x1350, conteudo/POSTS_COPIAVEIS.txt com post longo, curto,
+  story e respostas para comentários.
+- Conferência: testes 4/4, sem segredo/contato pessoal/dado real.

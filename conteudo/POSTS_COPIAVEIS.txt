@@ -1,0 +1,77 @@
+POSTS COPIÁVEIS — ESTUDO DE PROBABILIDADE SIMULADO
+(educacional; sem palpite, sem promessa, sem incentivo a apostar)
+
+============================================================
+POST LONGO (Facebook / LinkedIn / blog)
+============================================================
+Número atrasado está "para sair"? Eu testei com código.
+
+Dirijo projetos de tecnologia de forma autodidata, trabalhando com
+assistentes de IA, e resolvi responder essa pergunta com um
+experimento honesto em vez de opinião.
+
+Criei urnas abstratas simuladas (6 de 36, 5 de 28, 8 de 24) e rodei
+15.000 sorteios. Cinco estratégias escolhiam antes de cada sorteio:
+frequentes, recentes, atrasados, aleatório (controle) e número fixo
+(controle). Regra rígida: nada de olhar o futuro — a estratégia só
+usa o passado, pontua, e só depois o sorteio entra nas estatísticas.
+
+A matemática já prometia o resultado: acertos esperados por acaso =
+k²/N. Na urna 6 de 36, esperado 1,000. O que saiu: frequentes 1,005,
+recentes 1,005, atrasados 0,999, aleatório 0,999, fixo 1,004. Todo
+mundo colado no acaso, nas três urnas.
+
+E tem mais: repetindo o experimento com 100 sementes diferentes, o
+sinal que muita gente usaria para declarar "método funcionando"
+aparece umas 5 vezes em 100 por método, só por acaso. É o efeito dos
+testes múltiplos — quem vende método mostra a janela que funcionou e
+esconde as outras 95.
+
+Conclusão: a urna não tem memória. Número atrasado não está para
+sair, número quente não está quente. Isso se chama falácia do
+jogador, e agora eu tenho a prova reproduzível, com código aberto,
+rodando até no celular.
+
+Probabilidade não vira previsão. Mas entender isso já coloca a gente
+na frente de muita promessa vazia.
+
+#probabilidade #cienciadedados #matematica #python #estatistica
+
+============================================================
+POST CURTO (X / Threads / status)
+============================================================
+"Número atrasado está para sair" — testei 15.000 sorteios simulados,
+com controle aleatório e sem olhar o futuro. Frequentes, recentes e
+atrasados: tudo colado no puro acaso. A urna não tem memória. Isso é
+a falácia do jogador, provada com código aberto. 🧪
+
+============================================================
+STORY / CHAMADA CURTA
+============================================================
+Testei 15.000 sorteios simulados 🧪
+Frequentes, recentes e atrasados contra o acaso.
+Resultado: ninguém bateu o acaso. A urna não te deve nada.
+Arrasta para ver o estudo completo 👉
+
+============================================================
+RESPOSTAS PRONTAS PARA COMENTÁRIOS
+============================================================
+"Mas comigo funcionou uma vez!"
+→ Funciona mesmo, às vezes — é o acaso trabalhando. No meu estudo,
+  repetindo 100 vezes, o "sinal de vitória" aparece umas 5 vezes em
+  100 por método sem efeito nenhum. O teste honesto mostra todas as
+  repetições, não só a que deu certo.
+
+"Então frequência não serve para nada?"
+→ Serve para descrever o passado e para auditar se um sorteio é
+  honesto. O que ela não faz é mudar a chance do próximo sorteio,
+  que continua k/N para cada número.
+
+"Você usou dado de verdade?"
+→ Não. São urnas abstratas simuladas, de propósito: num laboratório
+  onde sabemos que não há truque, qualquer "vantagem" que aparece é
+  ruído — e foi exatamente isso que apareceu.
+
+"Posso rodar também?"
+→ Pode. É Python puro, sem internet, roda até no Termux do celular:
+  python3 estudo_probabilidade.py. Troca a semente e confere.
